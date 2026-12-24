@@ -14,5 +14,5 @@ for entry in "${LINKS[@]}"; do
   src="$DIR/${entry%%:*}"
   dest="$HOME/${entry#*:}"
   mkdir -p "$(dirname "$dest")"
-  ln -sfn "$src" "$dest"
+  ln -f "$src" "$dest"
 done
